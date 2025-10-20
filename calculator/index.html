@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app" aria-label="Calculator">
+    <div class="calculator" role="application">
+      <div class="display" aria-live="polite">
+        <div class="history" id="history" aria-hidden="true"></div>
+        <input id="display" class="screen" type="text" inputmode="decimal" aria-label="Current value" value="0" readonly />
+      </div>
+      <div class="keys" role="group" aria-label="Calculator keys">
+        <button data-action="clear" class="key fn" aria-label="Clear">AC</button>
+        <button data-action="sign" class="key fn" aria-label="Toggle sign">±</button>
+        <button data-action="percent" class="key fn" aria-label="Percent">%</button>
+        <button data-action="op" data-op="/" class="key op" aria-label="Divide">÷</button>
+
+        <button class="key" data-digit="7">7</button>
+        <button class="key" data-digit="8">8</button>
+        <button class="key" data-digit="9">9</button>
+        <button data-action="op" data-op="*" class="key op" aria-label="Multiply">×</button>
+
+        <button class="key" data-digit="4">4</button>
+        <button class="key" data-digit="5">5</button>
+        <button class="key" data-digit="6">6</button>
+        <button data-action="op" data-op="-" class="key op" aria-label="Subtract">−</button>
+
+        <button class="key" data-digit="1">1</button>
+        <button class="key" data-digit="2">2</button>
+        <button class="key" data-digit="3">3</button>
+        <button data-action="op" data-op="+" class="key op" aria-label="Add">+</button>
+
+        <button class="key zero" data-digit="0">0</button>
+        <button class="key" data-digit=".">.</button>
+        <button data-action="equals" class="key eq" aria-label="Equals">=</button>
+      </div>
+    </div>
+  </main>
+  <script src="script.js" type="module"></script>
+</body>
+</html>
